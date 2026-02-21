@@ -1,0 +1,137 @@
+/* Reset and Base Styles */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background-color: #1a1a24;
+  color: #ffffff;
+  display: flex;
+  justify-content: center;
+  padding-top: 50px;
+  min-height: 100vh;
+}
+
+.app-container {
+  width: 100%;
+  max-width: 600px;
+  text-align: center;
+}
+
+h1 {
+  font-size: 1.5rem;
+  margin-bottom: 30px;
+  font-weight: 600;
+}
+
+/* Input Section */
+.input-section {
+  background-color: #2b2b40;
+  padding: 20px 30px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 30px;
+}
+
+.label {
+  font-size: 1rem;
+}
+
+.time-inputs {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 1.2rem;
+}
+
+.time-inputs input {
+  background: transparent;
+  border: none;
+  border-bottom: 2px solid #ffffff;
+  color: #ffffff;
+  width: 40px;
+  font-size: 1.2rem;
+  text-align: center;
+  outline: none;
+}
+
+/* Hide number input arrows */
+.time-inputs input::-webkit-outer-spin-button,
+.time-inputs input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+/* Buttons */
+button {
+  cursor: pointer;
+  border: none;
+  border-radius: 20px;
+  font-weight: bold;
+  padding: 8px 24px;
+  transition: opacity 0.2s;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+#set-btn, .delete-btn {
+  background-color: #f0f56a;
+  color: #1a1a24;
+}
+
+/* Current Timers Section */
+.timers-header {
+  margin-bottom: 20px;
+}
+
+.timers-header span {
+  background-color: #3b3b52;
+  padding: 5px 20px;
+  border-radius: 20px;
+  font-size: 0.9rem;
+}
+
+#no-timers-msg {
+  color: #a0a0b5;
+  margin-top: 30px;
+}
+
+/* Dynamic Timer Rows */
+.timer-row {
+  background-color: #2b2b40;
+  padding: 15px 30px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 15px;
+}
+
+.timer-display {
+  font-size: 1.5rem;
+  font-weight: 500;
+}
+
+/* Timer Ended State */
+.timer-ended {
+  background-color: #f0f56a;
+  color: #1a1a24;
+}
+
+.timer-ended .ended-text {
+  font-size: 1.3rem;
+  font-weight: bold;
+  flex-grow: 1;
+}
+
+.timer-ended .stop-btn {
+  background-color: #2b2b40;
+  color: #ffffff;
+}
